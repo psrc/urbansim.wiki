@@ -6,9 +6,10 @@ What improvements would we want to make to UrbanSim / Simulation mode before put
 
 2) Finish the transition from County to Regional vacancy rates:  We switched back to the Regional after concluding that the implementation of Sub-Regional demand, via vacancy rates, still needed some work.  But we were attempting to work vacancy rates into the proposal weights (either with the land price variable, or on their own), but suspended that work after some mixed results.  
 
-3) Run as an integrated simulation with SoundCast: 
+3) Run as an integrated simulation with SoundCast. 
 
 4) Use LODES and/or the New Sectors:  At least the latter, maybe the former 
 
-5) 
+5) Re-test random seed variation, and be comfortable with the volatility shown.
+ 
 

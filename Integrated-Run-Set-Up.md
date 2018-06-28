@@ -1,0 +1,40 @@
+# Integrated Run Set-Up
+
+Urbansim and Soundcast can be run in tight integration, such that Urbansim simulates a set of years and pauses while Soundcast uses the latest results to produce travel model results, passing the results back to Urbansim to continue running. The following steps describe how to set up a new machine for integrated use.
+
+Note that all inputs are stored on the network drive at `R:\Urbansim\integration`
+
+## Install software
+* Download a specific version of Anaconda's Python packages
+    * Tested with Anaconda version 4.3.1 (Python 2.7.13), available at the network location above or from: https://repo.continuum.io/archive/Anaconda2-4.3.1-Windows-x86_64.exe
+
+* Create an *urbansim* virtual environment
+    * Open Anaconda prompt and enter: `conda create --name urbansim --file R:\urbansim\integration\urbansim-spec.yml`
+
+* Install Urbansim
+    * git clone https://github.com/psrc/urbansim
+    * git clone https://github.com/psrc/urbansim_data
+    * Set/update enviornment variables:
+        * `OPUS_HOME=c:\opusgit\urbansim_data`
+        * `OPUS_DATA_PATH=c:\opusgit\urbansim_data\data`
+        * `PYTHONPATH=c:\opusgit\urbansim`
+
+* Install Emme software and keys
+* [Configure Emme software ](https://github.com/psrc/soundcast/wiki/Soundcast-Install#emme-setup)
+* [Check for .NET](https://github.com/psrc/soundcast/wiki/Soundcast-Install#net-framework)
+
+* Setup Soundcast run directories
+* Folder structure must be as follows:
+    * D:\soundcast_root
+        * travel model skim outputs to be stored here (as available); if not running 2014 directly, start with an existing file. After all travel models are complete in an integrated run, the following files should exist:
+            * 2014-travelmodel.h5
+            * 2025-travelmodel.h5
+            * 2040-travelmodel.h5
+            * src (folder that contains Soundcast runs)
+                * [model year, e.g. 2025, 2040]
+                    * Soundcast code is cloned and placed in these folders, from: `https://github.com/psrc/soundcast`
+                    * Set Soundcast configuration to match model year and desired input set; see [Soundcast User's Guide](https://github.com/psrc/soundcast/wiki/Setup) for more information
+                    * Toggle `run_integrated = True` in input_configuration.py to generate skims for urbansim and use Urbansim inputs directly
+            * run_soundcast_2025.bat
+            * run_soundcast_2040.bat
+

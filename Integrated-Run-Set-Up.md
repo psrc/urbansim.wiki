@@ -38,7 +38,7 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
 
 * Setup Soundcast run directories
 * Folder structure must be as follows:
-    * D:\soundcast_root
+    * create empty directory `E:\soundcast_root`
         * travel model skim outputs to be stored here (as available); if not running 2014 directly, start with an existing file. After all travel models are complete in an integrated run, the following files should exist:
             * 2014-travelmodel.h5
             * 2025-travelmodel.h5

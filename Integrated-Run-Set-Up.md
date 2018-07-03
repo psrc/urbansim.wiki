@@ -16,8 +16,10 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
 * Create an *urbansim* virtual environment
     * Open Anaconda prompt and enter: `conda env create --name urbansim --file R:\urbansim\integration\urbansim-spec.yml`
 
-* Install Urbansim
-    * (optional): install Git from `R:\Urbansim\integration\Git-2.18.0-64-bit.exe` or download files from Github
+* Install Git
+    * install defaults from `R:\Urbansim\integration\Git-2.18.0-64-bit.exe`
+
+* Install Urbansim, via Git Bash
     * git clone https://github.com/psrc/urbansim
     * git clone https://github.com/psrc/urbansim_data
     * Set/update enviornment variables:

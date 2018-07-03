@@ -43,11 +43,12 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
             * 2014-travelmodel.h5
             * 2025-travelmodel.h5
             * 2040-travelmodel.h5
-            * src (folder that contains Soundcast runs)
-                * [model year, e.g. 2025, 2040]
-                    * Soundcast code is cloned and placed in these folders, from: `https://github.com/psrc/soundcast`
-                    * Set Soundcast configuration to match model year and desired input set; see [Soundcast User's Guide](https://github.com/psrc/soundcast/wiki/Setup) for more information
-                    * Toggle `run_integrated = True` in input_configuration.py to generate skims for urbansim and use Urbansim inputs directly
+            * create empty directory `src` (folder that contains Soundcast runs)
+                * for each year to be run (e.g., 2025, 2040); 2014 usually not needed as its a direct input
+                    * `git clone https://github.com/psrc/soundcast 2025`
+                    * `git clone https://github.com/psrc/soundcast 2040`
+                * Set Soundcast configuration to match model year and desired input set; see [Soundcast User's Guide](https://github.com/psrc/soundcast/wiki/Setup) for more information
+                * Toggle `run_integrated = True` in input_configuration.py to generate skims for urbansim and use Urbansim inputs directly
             * run_soundcast_2025.bat
             * run_soundcast_2040.bat
 

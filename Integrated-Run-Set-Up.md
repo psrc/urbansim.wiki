@@ -10,6 +10,8 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
 ## Install software
 * Download a specific version of Anaconda's Python packages
     * Tested with Anaconda version 4.3.1 (Python 2.7.13), available at the network location above or from: https://repo.continuum.io/archive/Anaconda2-4.3.1-Windows-x86_64.exe
+    * Select default options, except destination folder; install to C:\Anaconda
+    
 
 * Create an *urbansim* virtual environment
     * Open Anaconda prompt and enter: `conda create --name urbansim --file R:\urbansim\integration\urbansim-spec.yml`

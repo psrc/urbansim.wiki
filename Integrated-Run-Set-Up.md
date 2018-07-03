@@ -20,7 +20,7 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
     * install defaults from `R:\Urbansim\integration\Git-2.18.0-64-bit.exe`
 
 * Install Urbansim, via Git Bash
-    * change directory to the root E drive
+    * Create directory `E:\opusgit` and change to directory in Anaconda prompt 
     * git clone https://github.com/psrc/urbansim
     * git clone https://github.com/psrc/urbansim_data
     * Set Environment Variables  

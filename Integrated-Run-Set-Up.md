@@ -28,6 +28,9 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
             * `OPUS_HOME=E:\opusgit\urbansim_data`
             * `OPUS_DATA_PATH=E:\opusgit\urbansim_data\data`
             * `PYTHONPATH=E:\opusgit\urbansim`
+    * Confirm Urbansim install from Anaconda prompt:
+        * `activate urbansim`
+        * `python urbansim\opus_gui\opus.py` should start the Urbansim GUI
 
 * Install Emme software and keys
 * [Configure Emme software ](https://github.com/psrc/soundcast/wiki/Soundcast-Install#emme-setup)

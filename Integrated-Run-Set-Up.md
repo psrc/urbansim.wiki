@@ -35,6 +35,8 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
 * Install Emme software and keys
 * [Configure Emme software ](https://github.com/psrc/soundcast/wiki/Soundcast-Install#emme-setup)
 * [Check for .NET](https://github.com/psrc/soundcast/wiki/Soundcast-Install#net-framework)
+* [Set-up Emme keys](https://github.com/psrc/soundcast/wiki/Cloud-information)
+    * 
 
 * Setup Soundcast run directories
 * Folder structure must be as follows:
@@ -54,4 +56,5 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
                 * run_soundcast_2040.bat
 
 
-### Starting with 2014 skims `R:\Urbansim\integration`
+### 
+Starting with 2014 skims `R:\Urbansim\integration`

@@ -57,6 +57,8 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
                 * run_soundcast_2025.bat
                 * run_soundcast_2040.bat
 
+### Configure Soundcast Runs
+- Set all inputs in input_configuration.py to match model years and input sources. 
 
-### 
-Starting with 2014 skims `R:\Urbansim\integration`
+### Use Integrated Config File
+A specially-formatted Urbansim config file is used to control integrated runs. 

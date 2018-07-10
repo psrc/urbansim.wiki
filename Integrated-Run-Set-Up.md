@@ -62,6 +62,8 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
 - `run_integrated = True`
 - `urbansim_skims_dir = r'E:\soundcast_root'
 - `urbansim_outputs_dir = r'E:\opusgit\urbansim_data\data\psrc_parcel\2014SoundCastData\urbansim_outputs'`
+- If run is 2025 or 2040 (currently):
+    - `run_daysim_zone_inputs = False`
 
 ### Use Integrated Config File
 A specially-formatted Urbansim config file is used to control integrated runs. 

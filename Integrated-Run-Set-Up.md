@@ -59,6 +59,7 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
 
 ### Configure Soundcast Runs
 - Set all inputs in input_configuration.py to match model years and input sources. 
+- `run_integrated = True`
 
 ### Use Integrated Config File
 A specially-formatted Urbansim config file is used to control integrated runs. 

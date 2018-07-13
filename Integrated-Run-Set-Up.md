@@ -48,10 +48,10 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
             * 2025-travelmodel.h5
             * 2040-travelmodel.h5
             * create empty directory `src` (folder that contains Soundcast runs)
-                * for each year to be run (e.g., 2014, 2025, 2040); 2014 can be skipped - see notes below
-                    * `git clone https://github.com/psrc/soundcast 2014`
-                    * `git clone https://github.com/psrc/soundcast 2025`
-                    * `git clone https://github.com/psrc/soundcast 2040`
+                * clone **dev** branch of Soudncast for each year to be run (e.g., 2014, 2025, 2040); 2014 can be skipped - see notes below
+                    * `git clone https://github.com/psrc/soundcast -b dev 2014`
+                    * `git clone https://github.com/psrc/soundcast -b dev 2025`
+                    * `git clone https://github.com/psrc/soundcast -b dev 2040`
             * Copy the control files (run_soundcast_YYYY.bat) from 
                 * run_soundcast_2014.bat
                 * run_soundcast_2025.bat

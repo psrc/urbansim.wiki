@@ -65,7 +65,7 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
 - If run is 2025 or 2040:
     - `run_daysim_zone_inputs = False`
     - `add_distance_pricing = True`
-    - `add_distance_pricing = True`
+    - `add_hot_lane_tolls = True`
 
 
 ### Use Integrated Config File

@@ -37,6 +37,9 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
 * Install Emme software and keys
 * [Configure Emme software ](https://github.com/psrc/soundcast/wiki/Soundcast-Install#emme-setup)
     - Install Modeller Python path to: C:\Anaconda\envs\urbansim
+    - Make sure Toolboxes are set to include:
+        - %<$ProjectPath>%\standard.mtbx
+        - %<EmmePath>%\toolboxes\manual.mtbx
 * [Check for .NET](https://github.com/psrc/soundcast/wiki/Soundcast-Install#net-framework)
 * [Set-up Emme keys](https://github.com/psrc/soundcast/wiki/Cloud-information)
 

@@ -21,8 +21,8 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
 
 * Install Urbansim (dev branch), via Git Bash
     * Create directory `E:\opusgit` and change to directory in Anaconda prompt 
-    * git clone https://github.com/psrc/urbansim -b dev
-    * git clone https://github.com/psrc/urbansim_data -b dev
+    * `git clone https://github.com/psrc/urbansim -b dev`
+    * `git clone https://github.com/psrc/urbansim_data -b dev`
     * Set Environment Variables  
         * from System Properties -> Environment Variables -> User variables for Modeller -> New
             * `OPUS_HOME=E:\opusgit\urbansim_data`

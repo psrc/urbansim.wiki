@@ -44,7 +44,7 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
          * Save the authorization request to a network drive and open on your local machine (this is required because the authorization request will not work on AWS machines through the web, and must be generated from the machine that requires authorization.)
         * Open the request file from a local machine and enter Kris's credentials. Kris will receive an email of the authorization file, which should be copied to the server. 
         * Reopen the INRO Software Manager -> Emme -> Add Authorization -> "I already have an authorization file" and select the copied authorization file. 
-        * If a license is not available see Step 3 from [this reference](https://github.com/psrc/soundcast/wiki/Cloud-information)
+        * If a license is not available see Step 3 from [this reference](https://github.com/psrc/soundcast/wiki/Cloud-information). Licenses can be used by a single machine at a time and must first be available (deactivated) from one of the on-site servers before they are accessible for AWS machines. 
 
 * Open Emme Desktop and configure settings
     * Tools -> Application Options -> Modeller 

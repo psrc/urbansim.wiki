@@ -103,4 +103,4 @@ To start an urbansim run:
 * From Opus, select 'Open Project' and load the integrated config file: `E:\opusgit\urbansim_data\project_configs\psrc_refinement\psrc_parcel_luv_STC_new_sectors.xml`
 * From the 'Scenarios' tab, right-click the scenario ("psrc_stc_regional_dm_sc_integration") and select "Run This Scenario"
 * On the panel to the right, press "Start Simulation." The run name is displayed next to this and produces data that can be found under the run name in `E:\opusgit\urbansim_data\data\psrc_parcel\runs`
-* **Note**: the default config file assumes a 2014 Soundcast will not be run; make sure a skims input file (2014-travelmodel.h5) is stored in `E:\soundcast_root'
+* **Note**: the default config file assumes a 2014 Soundcast will not be run; make sure a skims input file (2014-travelmodel.h5) is stored in `E:\soundcast_root`

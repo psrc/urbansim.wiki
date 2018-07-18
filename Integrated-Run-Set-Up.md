@@ -96,10 +96,10 @@ A specially-formatted Urbansim config file is used to control integrated runs. N
 
 ### Starting Run
 To start an urbansim run:
-    * Open Anaconda prompt
-    * activate the Urbansim virtual environment by typing: `activate urbansim`
-    * change directories to `E:\opusgit\urbansim\opus_gui`
-    * Start the Opus program with `python opus.py`
-    * From Opus, select 'Open Project' and load the integrated config file: `E:\opusgit\urbansim_data\project_configs\psrc_refinement`
-    * From the 'Scenarios' tab, right-click the scenario ("psrc_stc_regional_dm_sc_integration") and select "Run This Scenario"
-    * On the panel to the right, press "Start Simulation." The run name is displayed next to this and produces data that can be found under the run name in `E:\opusgit\urbansim_data\data\psrc_parcel\runs`
+* Open Anaconda prompt
+* activate the Urbansim virtual environment by typing: `activate urbansim`
+* change directories to `E:\opusgit\urbansim\opus_gui`
+* Start the Opus program with `python opus.py`
+* From Opus, select 'Open Project' and load the integrated config file: `E:\opusgit\urbansim_data\project_configs\psrc_refinement`
+* From the 'Scenarios' tab, right-click the scenario ("psrc_stc_regional_dm_sc_integration") and select "Run This Scenario"
+* On the panel to the right, press "Start Simulation." The run name is displayed next to this and produces data that can be found under the run name in `E:\opusgit\urbansim_data\data\psrc_parcel\runs`

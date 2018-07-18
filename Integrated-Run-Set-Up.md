@@ -50,8 +50,8 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
     * Tools -> Application Options -> Modeller 
         * Set Python path to: `C:\Anaconda\envs\urbansim`, select Apply and 'Install Modeller Package'
     - Set Toolboxes to include:
-        - %<$ProjectPath>%\standard.mtbx
-        - %<EmmePath>%\toolboxes\manual.mtbx
+        - `%<$ProjectPath>%\standard.mtbx`
+        - `%<EmmePath>%\toolboxes\manual.mtbx`
 
 ### Setup Soundcast Run Directories
 * Soundcast folder structure must be defined as follows:

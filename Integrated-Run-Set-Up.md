@@ -33,30 +33,40 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
         * `activate urbansim`
         * `python urbansim\opus_gui\opus.py` should start the Urbansim GUI
 
-* Install Emme software and keys
-* [Configure Emme software ](https://github.com/psrc/soundcast/wiki/Soundcast-Install#emme-setup)
-    - Install Modeller Python path to: C:\Anaconda\envs\urbansim
-    - Make sure Toolboxes are set to include:
+### Install Emme Software and License
+* Install Emme exe from `R:\Urbansim\integration\emme435_64b`
+    * Install with default settings
+
+* Setup authorization files and keys (currently a huge pain until INRO releases their cloud modeling tools). 
+    * Open INRO Software Manager (running in background, or open from Emme install directory)
+         * On Authorizations tab, Choose Emme -> Add Authorization -> "I'm not online"
+         * Enter activation code from Kris
+         * Save the authorization request to a network drive and open on your local machine (this is required because the authorization request will not work on AWS machines through the web, and must be generated from the machine that requires authorization.)
+        * Open the request file from a local machine and enter Kris's credentials. Kris will receive an email of the authorization file, which should be copied to the server. 
+        * Reopen the INRO Software Manager -> Emme -> Add Authorization -> "I already have an authorization file" and select the copied authorization file. 
+
+* Open Emme Desktop and configure settings
+    * Tools -> Application Options -> Modeller 
+        * Set Python path to: `C:\Anaconda\envs\urbansim`, select Apply and 'Install Modeller Package'
+    - Set Toolboxes to include:
         - %<$ProjectPath>%\standard.mtbx
         - %<EmmePath>%\toolboxes\manual.mtbx
-* [Check for .NET](https://github.com/psrc/soundcast/wiki/Soundcast-Install#net-framework)
-* [Set-up Emme keys](https://github.com/psrc/soundcast/wiki/Cloud-information)
 
 ### Setup Soundcast Run Directories
-* Soundcast folder structure must be as follows:
+* Soundcast folder structure must be defined as follows:
     * create empty directory `E:\soundcast_root`
         * travel model skim outputs to be stored here (as available); if not running 2014 directly, start with an existing file. After all travel models are complete in an integrated run, the following files should exist (note that these skim files can be copied from past runs if needed):
             * 2014-travelmodel.h5
             * 2025-travelmodel.h5
             * 2040-travelmodel.h5
             * 2050-travelmodel.h5
-            * create empty directory `src` (folder that contains Soundcast runs)
-                * clone **dev** branch of Soundcast for each year to be run (e.g., 2014, 2025, 2040); 2014 can be skipped - see notes below
-                    * `git clone https://github.com/psrc/soundcast -b dev 2014`
-                    * `git clone https://github.com/psrc/soundcast -b dev 2025`
-                    * `git clone https://github.com/psrc/soundcast -b dev 2040`
-                    * `git clone https://github.com/psrc/soundcast -b dev 2050`
-            * Copy the control files (run_soundcast_YYYY.bat) from `R:\Urbansim\integration`
+        * Within  `E:\soundcast_root` create empty directory `src` (folder that contains Soundcast runs)
+            * clone **dev** branch of Soundcast for each year to be run (e.g., 2014, 2025, 2040); 2014 can be skipped - see notes below
+                * `git clone https://github.com/psrc/soundcast -b dev 2014`
+                * `git clone https://github.com/psrc/soundcast -b dev 2025`
+                * `git clone https://github.com/psrc/soundcast -b dev 2040`
+                * `git clone https://github.com/psrc/soundcast -b dev 2050`
+            * Copy the control files (run_soundcast_YYYY.bat) from `R:\Urbansim\integration` to `E:\soundcast_root\src`
                 * run_soundcast_2014.bat
                 * run_soundcast_2025.bat
                 * run_soundcast_2040.bat
@@ -73,8 +83,8 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
     - `add_hot_lane_tolls = True`
 
 
-### Use Integrated Config File
-A specially-formatted Urbansim config file is used to control integrated runs. Note that the above directions are for running Soundcast for all years (2014, 2025, 2040, and 2050). In many cases, 2014 skims will need to only be produced once and can be skipped. Similarly, 2050 travel model results may not always be required. To skip these Soundcast runs, comment the following codeblock from the Urbansim config file (shown for 2050):
+### Edit Integrated Config File
+A specially-formatted Urbansim config file is used to control integrated runs. Note that the above directions are for running Soundcast for all years (2014, 2025, 2040, and 2050). In many cases, 2014 skims will need to only be produced once and can be skipped. Similarly, 2050 travel model results may not always be required. To skip these Soundcast runs, comment out the following codeblock from the Urbansim config file (shown for 2050), including opening tag `<run_description ...>` to closing tag `<run_description>`:
 
 >           <run_description type="dictionary">
 >             <daysim_exchange_dir type="string">urbansim_outputs/2050</daysim_exchange_dir>
@@ -82,3 +92,13 @@ A specially-formatted Urbansim config file is used to control integrated runs. N
 >             <bank type="list">['2050']</bank>
 >             <emme2_batch_file_name type="string">run_soundcast_2050.bat</emme2_batch_file_name>
 >           </run_description>
+
+### Starting Run
+To start an urbansim run:
+    * Open Anaconda prompt
+    * activate the Urbansim virtual environment by typing: `activate urbansim`
+    * change directories to `E:\opusgit\urbansim\opus_gui`
+    * Start the Opus program with `python opus.py`
+    * From Opus, select 'Open Project' and load the integrated config file
+    * From the 'Scenarios' tab, right-click the scenario ("psrc_stc_regional_dm_sc_integration") and select "Run This Scenario"
+    * On the panel to the right, press "Start Simulation." The run name is displayed next to this and produces data that can be found under the run name in `E:\opusgit\urbansim_data\data\psrc_parcel\runs`

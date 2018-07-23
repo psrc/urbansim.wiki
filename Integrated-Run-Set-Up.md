@@ -54,38 +54,39 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
         - `%<EmmePath>%\toolboxes\manual.mtbx`
 
 ### Setup Soundcast Run Directories
-* Soundcast folder structure must be defined as follows:
-    * create empty directory `E:\soundcast_root`
-        * travel model skim outputs to be stored here (as available); if not running 2014 directly, start with an existing file. After all travel models are complete in an integrated run, the following files should exist (note that these skim files can be copied from past runs if needed):
+* Copy the entire `soundcast_root` folder (from `R:\Urbansim\integration`) and contents to the `E:\` drive. This folder contains Soundcast code formatted for integrated runs. The Soundcast code is taken from the dev branch on 7-23-18. 
+
+* Travel model skim outputs are stored in the `E:\soundcast_root` directory after a Soundcast run is complete; if not running 2014 or other runs directly, start with an existing file. After all travel models are complete in an integrated run, the following files should exist (note that these skim files can be copied from past runs if needed):
             * 2014-travelmodel.h5
             * 2025-travelmodel.h5
             * 2040-travelmodel.h5
             * 2050-travelmodel.h5
-        * Within  `E:\soundcast_root` create empty directory `src` (folder that contains Soundcast runs)
-            * clone **dev** branch of Soundcast for each year to be run (e.g., 2014, 2025, 2040); 2014 can be skipped - see notes below
-                * `git clone https://github.com/psrc/soundcast -b dev 2014`
-                * `git clone https://github.com/psrc/soundcast -b dev 2025`
-                * `git clone https://github.com/psrc/soundcast -b dev 2040`
-                * `git clone https://github.com/psrc/soundcast -b dev 2050`
-            * Copy the control files (run_soundcast_YYYY.bat) from `R:\Urbansim\integration` to `E:\soundcast_root\src`
-                * run_soundcast_2014.bat
-                * run_soundcast_2025.bat
-                * run_soundcast_2040.bat
-                * run_soundcast_2040.bat
 
-### Configure Soundcast Runs
-Set all inputs in input_configuration.py to match model years and input sources:
-    - scenario_name = '2014'
-    - model_year = '2014'
-    - main_inputs_folder = 'R:/SoundCast/Inputs/lodes/stay_the_course'
-Configure file exchange locations
-- `run_integrated = True`
-- `urbansim_skims_dir = r'E:\soundcast_root`
-- `urbansim_outputs_dir = r'E:\opusgit\urbansim_data\data\psrc_parcel\2014SoundCastData\urbansim_outputs'`
-- If run is 2025, 2040, or 2050:
-    - `run_daysim_zone_inputs = False`
-    - `add_distance_pricing = True`
-    - `add_hot_lane_tolls = True`
+**Note: the following steps are only required if rebuilding soundcast_root from scratch - otherwise skip to the [next section](https://github.com/psrc/urbansim/wiki/Integrated-Run-Set-Up#edit-integrated-config-file)**
+
+* Within  `E:\soundcast_root` create empty directory `src` (folder that contains Soundcast runs):
+    * clone **dev** branch of Soundcast for each year to be run (e.g., 2014, 2025, 2040); 2014 can be skipped - see notes above
+    * `git clone https://github.com/psrc/soundcast -b dev 2014`
+    * `git clone https://github.com/psrc/soundcast -b dev 2025`
+    * `git clone https://github.com/psrc/soundcast -b dev 2040`
+    * `git clone https://github.com/psrc/soundcast -b dev 2050`
+    * Copy the control files (run_soundcast_YYYY.bat) from `R:\Urbansim\integration\src` to `E:\soundcast_root\src`
+        * run_soundcast_2014.bat
+        * run_soundcast_2025.bat
+        * run_soundcast_2040.bat
+        * run_soundcast_2040.bat
+    * Set all inputs in input_configuration.py to match model years and input sources:
+        * scenario_name = '2014'
+        * model_year = '2014'
+        * main_inputs_folder = 'R:/SoundCast/Inputs/lodes/stay_the_course'
+    * Configure file exchange locations
+        * `run_integrated = True`
+        * `urbansim_skims_dir = r'E:\soundcast_root`
+        * `urbansim_outputs_dir = r'E:\opusgit\urbansim_data\data\psrc_parcel\2014SoundCastData\urbansim_outputs'`
+        * If run is 2025, 2040, or 2050:
+            * `run_daysim_zone_inputs = False`
+        * `add_distance_pricing = True`
+        * `add_hot_lane_tolls = True`
 
 
 ### Edit Integrated Config File

@@ -108,3 +108,10 @@ To start an urbansim run:
 * From the 'Scenarios' tab, right-click the scenario ("psrc_stc_regional_dm_sc_integration") and select "Run This Scenario"
 * On the panel to the right, press "Start Simulation." The run name is displayed next to this and produces data that can be found under the run name in `E:\opusgit\urbansim_data\data\psrc_parcel\runs`
 * **Note**: the default config file assumes a 2014 Soundcast will not be run; make sure a skims input file (2014-travelmodel.h5) is stored in `E:\soundcast_root`
+
+### Troubleshooting
+- If the config file fails to load (shows nothing in the GUI and reports and error in the prompt):
+    - Run the anaconda prompt as an administrator by right clicking on the icon and selecting "Run as administrator"
+    - For a more permanent solution to ensure the default is always run as an administrator:
+        - Right-click on the command prompt icon to get to properties
+        - From the Shortcut window, select Advanced and check "Run as administrator."

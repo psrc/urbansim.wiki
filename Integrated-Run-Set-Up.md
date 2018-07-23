@@ -74,7 +74,11 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
                 * run_soundcast_2040.bat
 
 ### Configure Soundcast Runs
-- Set all inputs in input_configuration.py to match model years and input sources. 
+Set all inputs in input_configuration.py to match model years and input sources:
+    - scenario_name = '2014'
+    - model_year = '2014'
+    - main_inputs_folder = 'R:/SoundCast/Inputs/lodes/stay_the_course'
+Configure file exchange locations
 - `run_integrated = True`
 - `urbansim_skims_dir = r'E:\soundcast_root`
 - `urbansim_outputs_dir = r'E:\opusgit\urbansim_data\data\psrc_parcel\2014SoundCastData\urbansim_outputs'`

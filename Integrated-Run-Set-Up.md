@@ -2,6 +2,11 @@
 
 Urbansim and Soundcast can be run in tight integration, such that Urbansim simulates a set of years and pauses while Soundcast uses the latest results to produce travel model results, passing the results back to Urbansim to continue running. The following steps describe how to set up a new machine for integrated use.
 
+Piset is able to clone a template machine (aws-model01 currently) that contains exact copies of software and data. He has done this for:
+* aws-model03
+* aws-model04
+* aws-model05
+
 ## Set up Cloud Server
 Amazon cloud servers may need to be activated before use. [Click here](https://549412163960.signin.aws.amazon.com/console) to manage runs. See Piset, Suzanne, or Brice for passwords. For initial setup and testing, use a smaller (cheaper instance) like the t2.medium. Go to the EC2 tab and view instances. Right click on the machine to be used and select Instance State -> Start. When moving to production mode, stop this instance and restart as a larger machine (r4.xlarge). Log into the AWS server the same as for local machines, using the shared modeler account. 
 

@@ -51,6 +51,12 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
         * Reopen the INRO Software Manager -> Emme -> Add Authorization -> "I already have an authorization file" and select the copied authorization file. 
         * If a license is not available see Step 3 from [this reference](https://github.com/psrc/soundcast/wiki/Cloud-information). Licenses can be used by a single machine at a time and must first be available (deactivated) from one of the on-site servers before they are accessible for AWS machines. 
 
+#### Emme Licenses in Use (7/24/18)
+* aws-model01: 10.10.10.208:5170 (modelsrv8)
+* aws-model03: 10.10.10.203:5170 (modelsrv3)
+* aws-model04: 10.10.10.206:5170 (modelsrv6)
+* aws-model05: 10.10.10.205:5170 (modelsrv5)
+
 * Open Emme Desktop and configure settings
     * Tools -> Application Options -> Modeller 
         * Set Python path to: `C:\Anaconda\envs\urbansim`, select Apply and 'Install Modeller Package'

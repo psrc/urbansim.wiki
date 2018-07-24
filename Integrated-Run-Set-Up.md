@@ -43,7 +43,7 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
     * Install with default settings
 
 * Setup authorization files and keys (currently a huge pain until INRO releases their cloud modeling tools). 
-    * Open INRO Software Manager (running in background, or open from Emme install directory)
+    * Open INRO Software Manager (running in background - hat icon in the right-bottom of the screen, or open from Emme install directory)
          * On Authorizations tab, Choose Emme -> Add Authorization -> "I'm not online"
          * Enter activation code from Kris
          * Save the authorization request to a network drive and open on your local machine (this is required because the authorization request will not work on AWS machines through the web, and must be generated from the machine that requires authorization.)

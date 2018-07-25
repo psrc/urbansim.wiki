@@ -127,3 +127,5 @@ To start an urbansim run:
     - For a more permanent solution to ensure the default is always run as an administrator:
         - Right-click on the command prompt icon to get to properties
         - From the Shortcut window, select Advanced and check "Run as administrator."
+- Error Code 60 for adding Emme authorizations:
+    - from INRO: "An unknown authorization error occurred. Error code: 60” indicates that there is an access issue on a subfolder boost_interprocess in C:\ProgramData folder (might be hidden). Rename this folder (to for exampleboost_interprocess.issue) and then try adding the authorization files again."

@@ -8,7 +8,7 @@ Piset is able to clone a template machine (aws-model01 currently) that contains 
 * aws-model05
 
 ## Set up Cloud Server
-Amazon cloud servers may need to be activated before use. [Click here](https://549412163960.signin.aws.amazon.com/console) to manage runs. See Piset, Suzanne, or Brice for passwords. For initial setup and testing, use a smaller (cheaper instance) like the t2.medium. Go to the EC2 tab and view instances. Right click on the machine to be used and select Instance State -> Start. When moving to production mode, stop this instance and restart as a larger machine (**r4.8xlarge**). Log into the AWS server the same as for local machines, using the shared modeler account. 
+Amazon cloud servers may need to be activated before use. [Click here](https://549412163960.signin.aws.amazon.com/console) to manage runs. See Piset, Suzanne, or Brice for passwords. For initial setup and testing, use a smaller (cheaper instance) like the t2.medium. Go to the EC2 tab and view instances. Right click on the machine to be used and select Instance State -> Start. When moving to production mode, stop this instance and restart as a larger machine (**r4.8xlarge** for integrated runs or **c4.xlarge** for Urbansim-only runs). Log into the AWS server the same as for local machines, using the shared modeler account. 
 
 Note that all inputs are stored on the network drive at `\\file2\e2projects_two\Urbansim\integration` referred to as the **'R' drive** from here on out. 
 

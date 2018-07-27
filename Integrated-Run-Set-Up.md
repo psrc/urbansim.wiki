@@ -129,3 +129,4 @@ To start an urbansim run:
         - From the Shortcut window, select Advanced and check "Run as administrator."
 - Error Code 60 for adding Emme authorizations:
     - from INRO: "An unknown authorization error occurred. Error code: 60” indicates that there is an access issue on a subfolder boost_interprocess in C:\ProgramData folder (might be hidden). Rename this folder (to for exampleboost_interprocess.issue) and then try adding the authorization files again."
+- Permissions issues on the E drive can break the Emme key and stop editing from remote machines. Right click on the E drive and give "Everyone" permission to modify, read&write, etc. (basically everything available). 

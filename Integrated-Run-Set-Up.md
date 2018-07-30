@@ -23,7 +23,6 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
 
 * Create an *urbansim* virtual environment
     * Open Anaconda prompt and enter: `conda env create --name model --file R:\urbansim\integration\model-spec.yml`
-    * Open Anaconda prompt and enter: `conda env create --name urbansim --file R:\urbansim\integration\urbansim-spec.yml`
 
 * Install Git
     * install defaults from `R:\Urbansim\integration\Git-2.18.0-64-bit.exe`
@@ -39,7 +38,7 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
             * `PYTHONPATH=E:\opusgit\urbansim`
     * **Restart Anaconda prompt** to refresh environmental variables
     * Confirm Urbansim install from Anaconda prompt:
-        * `activate urbansim`
+        * `activate model`
         * `python urbansim\opus_gui\opus.py` should start the Urbansim GUI
 
 ### Install Emme Software and License
@@ -63,7 +62,7 @@ Note that all inputs are stored on the network drive at `\\file2\e2projects_two\
 
 * Open Emme Desktop and configure settings
     * Tools -> Application Options -> Modeller 
-        * Set Python path to: `C:\Anaconda\envs\urbansim`, select Apply and 'Install Modeller Package'
+        * Set Python path to: `C:\Anaconda\envs\model`, select Apply and 'Install Modeller Package'
     - Set Toolboxes to include:
         - `%<$ProjectPath>%\standard.mtbx`
         - `%<EmmePath>%\toolboxes\manual.mtbx`
